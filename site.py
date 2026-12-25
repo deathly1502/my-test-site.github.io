@@ -10,10 +10,3 @@ def hello():
 if __name__ == "__main__":
     app.run(debug=True)
 
-#echo "# deathly1502.github.io" >> README.md
-#git init
-#git add README.md
-#git commit -m "first commit"
-#git branch -M main
-#git remote add origin https://github.com/deathly1502/deathly1502.github.io.git
-#git push -u origin main
